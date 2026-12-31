@@ -1,0 +1,37 @@
+{
+  "formato": "rumi-materiales/1",
+  "labor": "GAL-450-E",
+  "disparo": "GAL-450-E-EJEMPLO",
+  "materiales": [
+    {
+      "codigo": "EXP-001",
+      "nombre": "Emulsión 1000",
+      "cantidad": 12.4,
+      "unidad": "kg"
+    },
+    {
+      "codigo": "EXP-002",
+      "nombre": "Emulsión 3000",
+      "cantidad": 70,
+      "unidad": "cartuchos"
+    },
+    {
+      "codigo": "ACC-001",
+      "nombre": "Conector con mecha armada",
+      "cantidad": 36,
+      "unidad": "und"
+    },
+    {
+      "codigo": "ACC-002",
+      "nombre": "Mecha rápida",
+      "cantidad": 14,
+      "unidad": "m"
+    },
+    {
+      "codigo": "",
+      "nombre": "Perno split set de 5 pies",
+      "cantidad": 6,
+      "unidad": "pza"
+    }
+  ]
+}
